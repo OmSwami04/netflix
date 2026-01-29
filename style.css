@@ -1,5 +1,196 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  background-color: #000;
+}
+
+/* =========================
+   BACKGROUND IMAGE
+========================= */
+.background {
+  height: 100vh;
+  background: url("https://assets.nflxext.com/ffe/siteui/vlv3/cc73e7c7-7860-4ef4-8fc8-1baf24569d2f/web/IN-en-20260126-TRIFECTA-perspective_90d714e8-acc9-4253-ab46-ca6b349c1989_large.jpg")
+    center / cover no-repeat;
+  position: relative;
+}
+
+/* =========================
+   DARK OVERLAY
+========================= */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 120px;
+}
+
+.header img {
+  width: 160px;
+}
+
+/* =========================
+   HEADER RIGHT
+========================= */
+.head-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.head-right select {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #aaa;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.head-right a {
+  background-color: #e50914;
+  color: #ffffff;
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.head-right a:hover {
+  background-color: #f6121d;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero-section {
+  position: relative;
+  z-index: 2;
+  height: calc(100vh - 100px);
+  max-width: 950px;
+  margin: auto;
+  padding: 40px 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* =========================
+   MAIN HEADING (KEY FIX)
+========================= */
+.hero-section h1 {
+  font-size: 3.125rem;          /* 50px */
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  max-width: 640px;             /* 🔥 forces Netflix line break */
+  margin: 0 auto;
+}
+
+/* =========================
+   SUB TEXT
+========================= */
+.price {
+  font-size: 1.5rem;            /* 24px */
+  font-weight: 400;
+  margin-top: 16px;
+}
+
+.cta-text {
+  font-size: 1.25rem;           /* 20px */
+  font-weight: 400;
+  margin-top: 20px;
+}
+
+/* =========================
+   EMAIL FORM
+========================= */
+.email-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+/* INPUT */
+.email-form input {
+  width: 375px;
+  height: 56px;
+  padding: 16px;
+  font-size: 16px;
+  border-radius: 2px;
+  border: none;
+  outline: none;
+}
+
+/* BUTTON */
+.email-form button {
+  width: 200px;
+  height: 56px;
+  background-color: #e50914;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.email-form button:hover {
+  background-color: #f6121d;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .header {
+    padding: 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+    max-width: 100%;
+  }
+
+  .price {
+    font-size: 1.25rem;
+  }
+
+  .cta-text {
+    font-size: 1rem;
+  }
+
+  .email-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .email-form input,
+  .email-form button {
+    width: 100%;
+  }
 }

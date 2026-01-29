@@ -3,8 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="fav.png" type="image/png" />
+
+    <title>Netflix India – Watch TV Shows Online</title>
     <link rel="stylesheet" href="style.css" />
-    <title>Netflix</title>
   </head>
-  <body></body>
+  <body>
+    <!-- Background -->
+    <div class="background">
+      <div class="overlay"></div>
+
+      <!-- Header -->
+      <header class="header">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+          alt="Netflix Logo"
+        />
+        <div class="head-right">
+          <select>
+            <option>English</option>
+            <option>Hindi</option>
+          </select>
+          <a href="#">Sign In</a>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <h1>Unlimited movies, shows, and more</h1>
+        <p class="price">Starts at ₹149. Cancel at any time.</p>
+        <p class="cta-text">
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+
+        <form class="email-form">
+          <input type="email" placeholder="Email address" required />
+          <button type="submit">Get Started ></button>
+        </form>
+      </section>
+    </div>
+  </body>
 </html>
